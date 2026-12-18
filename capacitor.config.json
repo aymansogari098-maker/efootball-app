@@ -1,0 +1,9 @@
+{
+  "appId": "com.efootball.tournaments",
+  "appName": "بطولات eFootball",
+  "webDir": "www",
+  "bundledWebRuntime": false,
+  "android": {
+    "allowMixedContent": false
+  }
+}

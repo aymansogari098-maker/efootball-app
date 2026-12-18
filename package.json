@@ -1,0 +1,14 @@
+{
+  "name": "efootball-tournaments",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Offline eFootball tournament manager app",
+  "scripts": {
+    "build": "echo Static web app ready"
+  },
+  "dependencies": {
+    "@capacitor/android": "^6.1.2",
+    "@capacitor/cli": "^6.1.2",
+    "@capacitor/core": "^6.1.2"
+  }
+}
